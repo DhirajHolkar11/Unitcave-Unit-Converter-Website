@@ -44,7 +44,7 @@ export default function Navbar() {
         
 
         <div className="navbar__links navbar-item">
-          <Link href="/" className={pathname === '/' ? 'active-link' : ''}>Home</Link>
+          <Link href="/" className={pathname === '/' ? 'active-link' : ''}>Homen</Link>
         </div>
 
 
